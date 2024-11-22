@@ -18,3 +18,13 @@ Other options:
 3. "-internal-isystem /Users/shuanglong/Tools/llvm-test/lib/clang/20/include"
 4. "-internal-externc-isystem Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include",
 5. "-xc++"
+
+
+**SystemC Include Header Options**
+
+1. Firstly, we should include SystemC header files.
+2. Secondly, add the following option `-fcxx-exceptions`, as SystemC code use try and throw.
+
+
+
+
